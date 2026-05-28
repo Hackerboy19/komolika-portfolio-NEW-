@@ -1,0 +1,6 @@
+{
+  "name": "Komolika Model Portfolio",
+  "description": "The professional modeling portfolio and digital composites of Komolika, featuring lookbooks, vitals, work, and polaroids.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
